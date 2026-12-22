@@ -1,5 +1,4 @@
 import math as m # Sirve para funciones y operaciones avanzadas
-
 # Primer programa
 precio_original = 100 
 descuento = 0.15
